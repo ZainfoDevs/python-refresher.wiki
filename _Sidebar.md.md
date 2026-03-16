@@ -1,41 +1,40 @@
 # Python Refresher
 
-## Introduction
-- [Home](Home)
-- [What is Python](What-is-Python)
-- [How Python Executes Code](How-Python-Executes-Code)
-- [Integrated Development Environments](Integrated-Development-Environments)
-- [Installing Python](Installing-Python)
-- [Setting up Visual Studio Code](Setting-up-Visual-Studio-Code)
-- [Writing and Running a Python Program](Writing-and-Running-a-Python-Program)
+## 1 Introduction
+- [1.1 What is Python](1.1-What-is-Python)
+- [1.2 How Python Executes Code](1.2-How-Python-Executes-Code)
+- [1.3 Integrated Development Environments](1.3-Integrated-Development-Environments)
+- [1.4 Installing Python](1.4-Installing-Python)
+- [1.5 Setting up Visual Studio Code](1.5-Setting-up-Visual-Studio-Code)
+- [1.6 Writing and Running a Python Program](1.6-Writing-and-Running-a-Python-Program)
 
 ---
 
-## Python Fundamentals
-- Data Types
-- Operations with Data Types
-- Functions and Conditionals
-- Processing User Input
-- Loops
-- Building a Program
+## 2 Python Fundamentals
+- 2.1 Data Types
+- 2.2 Operations with Data Types
+- 2.3 Functions and Conditionals
+- 2.4 Processing User Input
+- 2.5 Loops
+- 2.6 Building a Program
 
 ---
 
-## Intermediate Python
-- List Comprehensions
-- More About Functions
-- File Processing
-- Modules
+## 3 Intermediate Python
+- 3.1 List Comprehensions
+- 3.2 More About Functions
+- 3.3 File Processing
+- 3.4 Modules
 
 ---
 
-## Working with Data
-- CSV Files
-- JSON Data
-- Excel Files
+## 4 Working with Data
+- 4.1 CSV
+- 4.2 JSON
+- 4.3 Excel
 
 ---
 
-## Scientific Computing
-- Introduction to NumPy
-- Numerical Computing
+## 5 Scientific Computing
+- 5.1 NumPy
+- 5.2 Numerical Computing
