@@ -47,6 +47,47 @@ You can navigate the tutorial by selecting the sections in the Wiki sidebar.
 
 ***
 
+# Table of Contents
+
+## 1 Introduction
+
+* [1.1 What is Python](1.1-What-is-Python)
+* [1.2 How Python Executes Code](1.2-How-Python-Executes-Code)
+* [1.3 Integrated Development Environments](1.3-Integrated-Development-Environments)
+* [1.4 Installing Python](1.4-Installing-Python)
+* [1.5 Setting up Visual Studio Code](1.5-Setting-up-Visual-Studio-Code)
+* [1.6 Writing and Running a Python Program](1.6-Writing-and-Running-a-Python-Program)
+
+## 2 Python Fundamentals
+
+* 2.1 Data Types
+* 2.2 Operations with Data Types
+* 2.3 Functions and Conditionals
+* 2.4 Processing User Input
+* 2.5 Loops
+* 2.6 Building a Program
+
+## 3 Intermediate Python
+
+* 3.1 List Comprehensions
+* 3.2 More About Functions
+* 3.3 File Processing
+* 3.4 Modules and Packages
+
+## 4 Working with Data
+
+* 4.1 CSV Files
+* 4.2 JSON Data
+* 4.3 Excel Files
+
+## 5 Scientific Computing
+
+* 5.1 Introduction to NumPy
+* 5.2 Numerical Computing
+
+
+***
+
 # Topics Covered in This Tutorial
 
 * Python programming fundamentals
