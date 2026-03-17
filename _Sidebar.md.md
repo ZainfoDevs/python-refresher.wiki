@@ -20,6 +20,16 @@
 
 ## 2 Python Fundamentals
 - [2.1 Data Types](2.1-Data-Types)
+- [2.1.1 Variables - Why and How to Use Variables](2.1.1Variables--Why-and-How-to-Use-Variables)
+- [2.1.2 Python Interactive Shell](2.1.2-Python-Interactive-Shell)
+- [2.1.3 Terminal](2.1.3-Terminal)
+- [2.1.4 Simple Types: Integers, Strings, and Floats](2.1.4-Simple-Types-Integers,-Strings,-and-Floats)
+- [2.1.5 List Types](2.1.5-List-Types)
+- [2.1.6 Ranges](2.1.6-Ranges)
+- [2.1.7 Data Type Attributes](2.1.7-Data-Type-Attributes)
+- [2.1.8 Dictionary Types](2.1.8-Dictionary-Types)
+- [2.1.9 Tuples](2.1.9-Tuples)
+- [2.1.10 How to Use Datatypes in the Real World?](2.1.10-How-to-Use-Datatypes-in-the-Real-World?)
 - [2.2 Operations with Data Types](2.2-Operations-with-Data-Types)
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
 - [2.4 Processing User Input](2.4-Processing-User-Input)
