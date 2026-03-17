@@ -10,6 +10,8 @@
 - [1.4.3 Installing Python on Windows](1.4.3-Installing-Python-on-Windows)
 - [1.4.4 Verifying Python Installaton on Windows](1.4.2-Verifying-Python-Installation-on-Windows)
 - [1.5 Setting up Visual Studio Code](1.5-Setting-up-Visual-Studio-Code)
+- [1.5.1 Setting up Visual Studio Code on macOS](1.5.1-Setting-up-Visual-Studio-Code-on-macOS)
+- [1.5.2 Setting up Visual Studio Code on Windows](1.5.2-Setting-up-Visual-Studio-Code-on-Windows)
 - [1.6 Writing and Running a Python Program](1.6-Writing-and-Running-a-Python-Program)
 
 ---
