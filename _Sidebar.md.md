@@ -19,12 +19,12 @@
 ---
 
 ## 2 Python Fundamentals
-- 2.1 Data Types
-- 2.2 Operations with Data Types
-- 2.3 Functions and Conditionals
-- 2.4 Processing User Input
-- 2.5 Loops
-- 2.6 Building a Program
+- [2.1 Data Types](2.1-Data-Types)
+- [2.2 Operations with Data Types](2.2-Operations-with-Data-Types)
+- [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
+- [2.4 Processing User Input](2.4-Processing-User-Input)
+- [2.5 Loops](2.5-Loops)
+- [2.6 Building a Program](2.6-Building-a-program)
 
 ---
 
