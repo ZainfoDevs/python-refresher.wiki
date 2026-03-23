@@ -29,6 +29,7 @@
 - [2.1.5.1 List Types Inforgraphic](2.1.5.1-List-Types-Inforgraphic)
 - [2.1.6 Ranges](2.1.6-Ranges)
 - [2.1.7 Data Type Attributes](2.1.7-Data-Type-Attributes)
+- [2.1.7.1 How to Find Out What Code You Need](2.1.7.1-How-to-Find-Out-What-Code-You-Need)
 - [2.1.8 Dictionary Types](2.1.8-Dictionary-Types)
 - [2.1.9 Tuples](2.1.9-Tuples)
 - [2.1.10 How to Use Datatypes in the Real World?](2.1.10-How-to-Use-Datatypes-in-the-Real-World?)
