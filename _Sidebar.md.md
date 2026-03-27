@@ -35,6 +35,7 @@
 - [2.1.10 How to Use Datatypes in the Real World?](2.1.10-How-to-Use-Datatypes-in-the-Real-World?)
 - [2.1.11 ZainfoDevs Visual Cheat Sheet (Ready to Paste)](2.1.10-ZainfoDevs-Visual-Cheat-Sheet-(-Ready-to-Paste-)-)
 - [2.2 Operations with Data Types](2.2-Operations-with-Data-Types)
+- [2.2.1 Introduction](2.2.1-Introduction)
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
 - [2.4 Processing User Input](2.4-Processing-User-Input)
 - [2.5 Loops](2.5-Loops)
