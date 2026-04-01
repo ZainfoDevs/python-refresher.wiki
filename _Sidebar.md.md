@@ -39,7 +39,7 @@
 - [2.2.2 Supplementary Information — Operations with Lists](2.2.2-Supplementary-Information-—-Operations-with-Lists)
 - [2.2.3 Accessing Lists Items](2.2.3-Accessing-Lists-Items)
 - [2.2.4 Accessing List Slices](2.2.4-Accessing-List-Slices)
-- [2.2.5 Accessing Items and Slices with Negative Indexes](2.2.5-Accessing-Items-and-Slices-with-Negative-Indexes)
+- [2.2.5 Accessing Items and Slicing with Negative Indexes](2.2.5-Accessing-Items-and-Slicing-with-Negative-Indexes)
 - [2.2.6 Accessing Characters & Slices in Strings](2.2.6-Accessing-Characters-&-Slices-in-Strings)
 - [2.2.7 Accessing Items in Dictionaries](2.2.7-Accessing-Items-in-Dictionaries)
 - [2.2.8 Tip: Converting Between Datatypes](2.2.8-Tip-Converting-Between-Datatypes)
