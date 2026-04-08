@@ -46,7 +46,7 @@
 - [2.2.9 Cheat Sheet – Operations with Data Types](2.2.9-Cheat-Sheet-–-Operations-with-Data-Types)
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
 - [2.3.1 Creating Custom Functions in Python](2.3.1-Creating-Custom-Functions-in-Python)
-- [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
+- [2.3.2 The Role of a `return` Statement](2.3.2-The-Role-of-a-`return`-Statement)
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
