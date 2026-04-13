@@ -49,7 +49,7 @@
 - [2.3.2 The Role of a `return` Statement](2.3.2-The-Role-of-a-`return`-Statement)
 - [2.3.3 Intro to Conditionals](2.3.3-Intro-to-Conditionals)
 - [2.3.4 If Conditional Example](2.3.1-If-Conditional-Example)
-- [2.3.5 Conditional Explained Line by Line](2.3.5-Conditional-Explained-Line-by-Line)
+- [2.3.5 How the Function Makes Decisions](2.3.5-How-the-Function-Makes-Decisions)
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
