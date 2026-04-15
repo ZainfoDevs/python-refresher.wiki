@@ -51,7 +51,7 @@
 - [2.3.4 If Conditional Example](2.3.1-If-Conditional-Example)
 - [2.3.5 How the Function Makes Decisions](2.3.5-How-the-Function-Makes-Decisions)
 - [2.3.6 Using Conditionals Outside Functions](2.3.6-Using-Conditionals-Outside-Functions)
-- [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
+- [2.3.7 Combining Conditions with `and` and `or`](2.3.7-Combining-Conditions-with-`and`-and-`or`)
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
 - [2.4 Processing User Input](2.4-Processing-User-Input)
 - [2.5 Loops](2.5-Loops)
