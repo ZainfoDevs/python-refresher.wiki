@@ -55,7 +55,12 @@
 - [2.3.8 Elif Conditionals](2.3.8-Elif-Conditionals)
 - [2.3.9 Understanding White Space](2.3.9-Understanding-White-Space)
 - [2.3.10 Cheat Sheet: Functions & Conditionals](2.3.10-Cheat-Sheet-Functions-&-Conditionals)
-- [2.4 Processing User Input](2.4-Processing-User-Input)
+- [2.4 Processing User Input - Introduction](2.4-Processing-User-Input--Introdcution)
+- [2.4.1 User Input](2.4.1-User-Input)
+- [2.4.2 String Formatting](2.4.2-String-Formatting)
+- [2.4.3 String Formatting with Multiple Variables](2.4.3-String-Formatting-with-Multiple-Variables)
+- [2.4.4 Supplementary Info On String Formatting](2.4.4-Supplementary-Info-On-String-Formatting)
+- [2.4.5 Cheatsheet: Processing User Input](2.4.5-Cheatsheet-Processing-User-Input)
 - [2.5 Loops](2.5-Loops)
 - [2.6 Building a Program](2.6-Building-a-program)
 
