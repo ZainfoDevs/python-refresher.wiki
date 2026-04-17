@@ -59,7 +59,7 @@
 - [2.4.1 Fixing User Input with `float()`](2.4.1-Fixing-User-Input-with-`float()`)
 - [2.4.2 Formatting User Output](2.4.2-Formatting-User-Output)
 - [2.4.3 Formatting Strings with Multiple Values](2.4.3-Formatting-Strings-with-Multiple-Values)
-- [2.4.4 Supplementary Info On String Formatting](2.4.4-Supplementary-Info-On-String-Formatting)
+- [2.4.4  Supplementary — Using the `.format()` Method](2.4.4-Supplementary—-Using-the-`.format()`-Method)
 - [2.4.5 Cheatsheet: Processing User Input](2.4.5-Cheatsheet-Processing-User-Input)
 - [2.5 Loops](2.5-Loops)
 - [2.6 Building a Program](2.6-Building-a-program)
