@@ -52,7 +52,7 @@
 - [2.3.6 Using Conditionals Outside Functions](2.3.6-Using-Conditionals-Outside-Functions)
 - [2.3.7 Combining Conditions with `and` and `or`](2.3.7-Combining-Conditions-with-`and`-and-`or`)
 - [2.3.8 Elif Conditionals](2.3.8-Elif-Conditionals)
-- [2.3.9 Understanding White Space](2.3.9-Understanding-White-Space)
+- [2.3.9 Working with White Space in Python](2.3.9-Working-with-White-Space-in-Python)
 - [2.3.10 Cheat Sheet: Functions & Conditionals](2.3.10-Cheat-Sheet-Functions-&-Conditionals)
 - [2.4 Processing User Input](2.4-Processing-User-Input)
 - [2.4.1 Fixing User Input with `float()`](2.4.1-Fixing-User-Input-with-`float()`)
