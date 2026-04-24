@@ -61,6 +61,13 @@
 - [2.4.4  Supplementary — Using the `.format()` Method](2.4.4-Supplementary—-Using-the-`.format()`-Method)
 - [2.4.5 Cheatsheet — Processing User Input](2.4.5-Cheatsheet---Processing-User-Input)
 - [2.5 Loops](2.5-Loops)
+- [2.5.1 Working with For Loops](2.5.1-Working-with-For-Loops)
+- [2.5.2 Looping Through Dictionaries](2.5.2-Looping-Through-Dictionaries)
+- [2.5.3 Combining Loops with String Formatting](2.5.3-Combining-Loops-with-String-Formatting)
+- [2.5.4 Introduction – While Loops](2.5.4-Introduction-–-While-Loops)
+- [2.5.5 Working with While Loops](2.5.5-Working-with-While-Loops)
+- [2.5.6 Controlling Loops with break and continue](2.5.6-Controlling-Loops-with-break-and-continue)
+- [2.5.7 Cheat Sheet – Loops](2.5.7-Cheat-Shee-–-Loops)
 - [2.6 Building a Program](2.6-Building-a-program)
 
 ---
