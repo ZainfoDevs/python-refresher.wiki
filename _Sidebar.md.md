@@ -69,7 +69,12 @@
 - [2.5.6 Working with While Loops](2.5.6-Working-with-While-Loops)
 - [2.5.7 Controlling Loops with break and continue](2.5.7-Controlling-Loops-with-break-and-continue)
 - [2.5.8 Cheat Sheet – Loops](2.5.8-Cheat-Sheet-–-Loops)
-- [2.6 Building a Program](2.6-Building-a-program)
+- [2.6 Python Fundamentals in Practice](2.6-Python-Fundamentals-in-Practice)
+- [2.6.1 Understanding the Problem](2.6.1-Understanding-the-Problem)
+- [2.6.2 Building a Sentence Maker Program](2.6.2-Building-a-Sentence-Maker-Program)
+- [2.6.3 Building the While Loop](2.6.3-Building-the-While-Loop)
+- [2.6.4 Making the Output User-Friendly](2.6.4-Making-the-Output-User-Friendly)
+
 
 ---
 
