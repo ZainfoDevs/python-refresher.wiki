@@ -68,7 +68,7 @@
 - [2.5.5 Introduction – While Loops](2.5.5-Introduction-–-While-Loops)
 - [2.5.6 Working with While Loops](2.5.6-Working-with-While-Loops)
 - [2.5.7 Controlling Loops with break and continue](2.5.7-Controlling-Loops-with-break-and-continue)
-- [2.5.8 Cheat Sheet – Loops](2.5.8-Cheat-Shee-–-Loops)
+- [2.5.8 Cheat Sheet – Loops](2.5.8-Cheat-Sheet-–-Loops)
 - [2.6 Building a Program](2.6-Building-a-program)
 
 ---
