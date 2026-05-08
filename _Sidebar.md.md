@@ -72,7 +72,7 @@
 - [2.6 Python Fundamentals in Practice](2.6-Python-Fundamentals-in-Practice)
 - [2.6.1 Understanding the Problem](2.6.1-Understanding-the-Problem)
 - [2.6.2 Building a Sentence Maker Program](2.6.2-Building-a-Sentence-Maker-Program)
-- [2.6.3 Building the While Loop](2.6.3-Building-the-While-Loop)
+- [2.6.3 Building the `while` Loop](2.6.3-Building-the-`while`-Loop)
 - [2.6.4 Making the Output User-Friendly](2.6.4-Making-the-Output-User-Friendly)
 
 
