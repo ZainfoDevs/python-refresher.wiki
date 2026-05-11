@@ -79,7 +79,11 @@
 ---
 
 ## 3 Intermediate Python
-- 3.1 List Comprehensions
+- [3.1. List Comprehensions](3.1.-List-Comprehensions)
+- [3.1.1 Simple List Comprehensions](3.1.1-Simple-List-Comprehensions)
+- [3.1.2 List Comprehensions with `if` Conditions](3.1.2-List-Comprehensions-with-`if`-Conditions)
+- [3.1.3 List Comprehensions with `if-else` Conditions](3.1.3-List-Comprehensions-with-`if-else`-Conditions)
+- [3.1.4 Cheatsheet - List Comprehensions](3.1.4-Cheatsheet-List-Comprehensions)
 - 3.2 More About Functions
 - 3.3 File Processing
 - 3.4 Modules
