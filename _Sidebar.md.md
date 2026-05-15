@@ -84,7 +84,11 @@
 - [3.1.2 List Comprehensions with `if` Conditions](3.1.2-List-Comprehensions-with-`if`-Conditions)
 - [3.1.3 List Comprehensions with `if-else` Conditions](3.1.3-List-Comprehensions-with-`if-else`-Conditions)
 - [3.1.4 Cheatsheet - List Comprehensions](3.1.4-Cheatsheet-List-Comprehensions)
-- 3.2 More About Functions
+- [3.2 More About Functions](3.2-More-About-Functions)
+- [3.2.1 Functions with Multiple Arguments](3.2.1-Functions-with-Multiple-Arguments)
+- [3.2.2 Function Arguments and Parameters](3.2.2-Function-Arguments-and-Parameters)
+- [3.2.3 Functions with an Arbitrary Number of Arguments](3.2.3-Functions-with-an-Arbitrary-Number-of-Arguments)
+- [3.2.4 Functions Cheatsheet](3.2.4-Functions-Cheatsheet)
 - 3.3 File Processing
 - 3.4 Modules
 - [3.5 Using Python with Real Data](3.5-Using-Python-with-Real-Data)
