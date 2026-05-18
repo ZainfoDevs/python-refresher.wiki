@@ -91,6 +91,15 @@
 - [3.2.4 Functions with an Arbitrary Number of Keyword Arguments](3.2.4-Functions-with-an-Arbitrary-Number-of-Keyword-Arguments)
 - [3.2.5 Cheatsheet – Supplementary Information on Functions](3.2.5-Cheatsheet-–-Supplementary-Information-on-Functions)
 - [3.3 File Processing](3.3-File-Processing)
+- [3.3.1 Processing Files with Python](3.3.1-Processing-Files-with-Python)
+- [3.3.2 Reading Text from a File](3.3.2-Reading-Text-from-a-File)
+- [3.3.3 Understanding the File Cursor](3.3.3-Understanding-the-File-Cursor)
+- [3.3.4 Closing a File](3.3.4-Closing-a-File)
+- [3.3.5 Opening Files Using a `with` Context Manager](3.3.5-Opening-Files-Using-a-with-Context-Manager)
+- [3.3.6 Working with File Paths](3.3.6-Working-with-File-Paths)
+- [3.3.7 Writing Text to a File](3.3.7-Writing-Text-to-a-File)
+- [3.3.8 Appending Text to an Existing File](3.3.8-Appending-Text-to-an-Existing-File)
+- [3.3.9 Cheatsheet – File Processing](3.3.9-Cheatsheet-File-Processing)
 - 3.4 Modules
 - [3.5 Using Python with Real Data](3.5-Using-Python-with-Real-Data)
 
