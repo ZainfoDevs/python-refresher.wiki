@@ -89,7 +89,7 @@
 - [3.2.2 Function Arguments and Parameters](3.2.2-Function-Arguments-and-Parameters)
 - [3.2.3 Functions with an Arbitrary Number of Arguments](3.2.3-Functions-with-an-Arbitrary-Number-of-Arguments)
 - [3.2.4 Functions with an Arbitrary Number of Keyword Arguments](3.2.4-Functions-with-an-Arbitrary-Number-of-Keyword-Arguments)
-- [3.2.5 Functions Cheatsheet](3.2.5-Functions-Cheatsheet)
+- [3.2.5 Cheatsheet – Supplementary Information on Functions](3.2.5-Cheatsheet-–-Supplementary-Information-on-Functions)
 - 3.3 File Processing
 - 3.4 Modules
 - [3.5 Using Python with Real Data](3.5-Using-Python-with-Real-Data)
