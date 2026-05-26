@@ -16,7 +16,8 @@
 - [1.6 Writing and Running a Python Program](1.6-Writing-and-Running-a-Python-Program)
 - [1.7 Python Arithmetic Operators](1.6-Python-Arithmetic-Operators)
 
----
+
+***
 
 ## 2 Python Fundamentals
 - [2.1 Data Types](2.1-Data-Types)
@@ -76,7 +77,7 @@
 - [2.6.4 Making the Output User-Friendly](2.6.4-Making-the-Output-User-Friendly)
 
 
----
+***
 
 ## 3 Intermediate Python
 - [3.1. List Comprehensions](3.1.-List-Comprehensions)
@@ -100,9 +101,7 @@
 - [3.3.7 Writing Text to a File](3.3.7-Writing-Text-to-a-File)
 - [3.3.8 Appending Text to an Existing File](3.3.8-Appending-Text-to-an-Existing-File)
 - [3.3.9 Cheatsheet – File Processing](3.3.9-Cheatsheet-File-Processing)
-- [3.4 Using Python with Real Data](3.4-Using-Python-with-Real-Data)
 
----
 
 
 ***
@@ -117,7 +116,8 @@
 - 5.2 JSON
 - 5.3 Excel
 
----
+
+***
 
 ## 6 Scientific Computing
 - 6.1 NumPy
