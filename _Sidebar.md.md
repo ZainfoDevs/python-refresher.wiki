@@ -100,18 +100,25 @@
 - [3.3.7 Writing Text to a File](3.3.7-Writing-Text-to-a-File)
 - [3.3.8 Appending Text to an Existing File](3.3.8-Appending-Text-to-an-Existing-File)
 - [3.3.9 Cheatsheet – File Processing](3.3.9-Cheatsheet-File-Processing)
-- 3.4 Modules
-- [3.5 Using Python with Real Data](3.5-Using-Python-with-Real-Data)
+- [3.4 Using Python with Real Data](3.4-Using-Python-with-Real-Data)
 
 ---
 
-## 4 Working with Data
-- 4.1 CSV
-- 4.2 JSON
-- 4.3 Excel
+
+***
+
+## 4 Modules
+
+
+***
+
+## 5 Working with Data
+- 5.1 CSV
+- 5.2 JSON
+- 5.3 Excel
 
 ---
 
-## 5 Scientific Computing
-- 5.1 NumPy
-- 5.2 Numerical Computing
+## 6 Scientific Computing
+- 6.1 NumPy
+- 6.2 Numerical Computing
