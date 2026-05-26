@@ -106,7 +106,15 @@
 
 ***
 
-## 4 Modules
+## Advanced Python
+- [4.1 Modules in Python](4.1-Modules-in-Python)
+- [4.1.1 Built-in Modules](4.1.1-Built-in-Modules)
+- [4.1.2 Standard Library Modules](4.1.2-Standard-Library-Modules)
+- [4.1.3 Third-Party Modules](4.1.3-Third-Party-Modules)
+- [4.1.4 Installing Third-Party Modules with pip](4.1.4-Installing-Third-Party-Modules-with-pip)
+- [4.1.5 Creating Your Own Modules](4.1.5-Creating-Your-Own-Modules)
+- [4.1.6 Module Search Path](4.1.6-Module-Search-Path)
+- [4.1.7 Cheatsheet – Python Modules](4.1.7-Cheatsheet-Python-Modules)
 
 
 ***
