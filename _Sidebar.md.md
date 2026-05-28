@@ -114,7 +114,7 @@
 - [4.1.4 Installing Third-Party Modules with pip](4.1.4-Installing-Third-Party-Modules-with-pip)
 - [4.1.5 Creating Your Own Modules](4.1.5-Creating-Your-Own-Modules)
 - [4.1.6 Module Search Path](4.1.6-Module-Search-Path)
-- [4.1.7 Cheatsheet – Python Modules](4.1.7-Cheatsheet-Python-Modules)
+- [4.1.7 Cheatsheet—Python Modules](4.1.7-Cheatsheet---Python-Modules)
 
 
 ***
