@@ -120,6 +120,7 @@
 ***
 
 ## 5 Working with Data
+- [5.1 Introduction to Data Files](5.1-Introduction-to-Data-Files)
 - [5.1 CSV](5.1-CSV-)
 - 5.2 JSON
 - 5.3 Excel
