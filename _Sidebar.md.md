@@ -124,7 +124,7 @@
 - [5.2 Introduction to pandas](5.2-Introduction-to-pandas)
 - [5.3 Installing `pandas` and `IPython`](5.3-Installing-`pandas`-and-`IPython`)
 - [5.4 Introduction to `pandas` DataFrames](5.4-Introduction-to-`pandas`-DataFrames)
-- [5.2 Introduction to pandas](5.2-Introduction-to-pandas)
+- [5.5 Installing Jupyter Notebook](5.5-Installing-Jupyter-Notebook)
 - [5.2 Introduction to pandas](5.2-Introduction-to-pandas)
 - [5.2 Introduction to pandas](5.2-Introduction-to-pandas)
 - [5.2 Introduction to pandas](5.2-Introduction-to-pandas)
