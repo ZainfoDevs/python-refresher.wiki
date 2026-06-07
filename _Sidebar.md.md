@@ -129,6 +129,7 @@
 - [5.7 How to Load CSV Files with `pandas` in Jupyter Notebook](5.7-How-to-Load-CSV-Files-with-`pandas`-in-Jupyter-Notebook)
 - [5.8 Exercise: Load JSON Files in Python](5.8-Exercise-Load-JSON-Files-in-Python)
 - [5.9 Solution: Load JSON Files in Python](5.9-Solution-Load-JSON-Files-in-Python)
+- [5.10 How to Load Excel Files with `pandas` in Jupyter Notebook](5.10-How-to-Load-Excel-Files-with-`pandas`-in-Jupyter-Notebook)
 - [5.1 CSV](5.1-CSV-)
 - 5.2 JSON
 - 5.3 Excel
