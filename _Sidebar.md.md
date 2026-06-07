@@ -127,7 +127,7 @@
 - [5.5 Installing Jupyter Notebook](5.5-Installing-Jupyter-Notebook)
 - [5.6 Getting Started with Jupyter Notebook](5.6-Getting-Started-with-Jupyter-Notebook)
 - [5.7 How to Load CSV Files with `pandas` in Jupyter Notebook](5.7-How-to-Load-CSV-Files-with-`pandas`-in-Jupyter-Notebook)
-- [5.2 Introduction to pandas](5.2-Introduction-to-pandas)
+- [5.8 Exercise: Load JSON Files in Python](5.8-Exercise-Load-JSON-Files-in-Python)
 - [5.2 Introduction to pandas](5.2-Introduction-to-pandas)
 - [5.1 CSV](5.1-CSV-)
 - 5.2 JSON
