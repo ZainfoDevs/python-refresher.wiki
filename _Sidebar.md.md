@@ -132,6 +132,7 @@
 - [5.10 How to Load Excel Files with `pandas` in Jupyter Notebook](5.10-How-to-Load-Excel-Files-with-`pandas`-in-Jupyter-Notebook)
 - [5.11 How to Load Plain Text Files with `pandas` in Jupyter Notebook](5.11-How-to-Load-Plain-Text-Files-with-`pandas`-in-Jupyter-Notebook)
 - [5.12 How to Set Column Headers in pandas](5.12-How-to-Set-Column-Headers-in-pandas)
+- [5.13 How to Set an Index Column in pandas](5.13-How-to-Set-an-Index-Column-in-pandas)
 - [5.1 CSV](5.1-CSV-)
 - 5.2 JSON
 - 5.3 Excel
