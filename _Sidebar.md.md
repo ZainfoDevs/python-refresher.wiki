@@ -136,6 +136,7 @@
 - [5.14 How to Access and Filter Data in a `pandas` DataFrame](5.14-How-to-Access-and-Filter-Data-in-a-`pandas`-DataFrame)
 - [5.15 How to Delete Columns and Rows](5.15-How-to-Delete-Columns-and-Rows)
 - [5.16 How to Add and Update Rows and Columns in a DataFrame](5.16-How-to-Add-and-Update-Rows-and-Columns-in-a-DataFrame)
+- [5.17 How to Convert Addresses to Geographic Coordinates in Python](5.17-How-to-Convert-Addresses-to-Geographic-Coordinates-in-Python)
 - [5.1 CSV](5.1-CSV-)
 - 5.2 JSON
 - 5.3 Excel
