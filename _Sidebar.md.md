@@ -137,13 +137,15 @@
 - [5.15 How to Delete Columns and Rows](5.15-How-to-Delete-Columns-and-Rows)
 - [5.16 How to Add and Update Rows and Columns in a DataFrame](5.16-How-to-Add-and-Update-Rows-and-Columns-in-a-DataFrame)
 - [5.17 Project: Converting Addresses to Geographic Coordinates](5.17-Project-Converting-Addresses-to-Geographic-Coordinates)
-- [5.1 CSV](5.1-CSV-)
-- 5.2 JSON
-- 5.3 Excel
 
 
 ***
 
-## 6 Scientific Computing
-- 6.1 NumPy
-- 6.2 Numerical Computing
+## 6 Object-Oriented Programming (OOP) Basics for Python APIs
+
+
+***
+
+## 7 Scientific Computing
+- 7.1 NumPy
+- 7.2 Numerical Computing
