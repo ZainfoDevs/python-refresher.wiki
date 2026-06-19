@@ -142,6 +142,7 @@
 ***
 
 ## 6 Object-Oriented Programming (OOP) Basics for Python APIs
+- [6.1 Introduction to Object-Oriented Programming in Python](6.1-Introduction-to-Object-Oriented-Programming-in-Python)
 
 
 ***
