@@ -145,6 +145,7 @@
 - [6.1 Introduction to Object-Oriented Programming in Python](6.1-Introduction-to-Object-Oriented-Programming-in-Python)
 - [6.2 Magic Methods](6.2-Magic-Methods)
 - [6.3 Project: Build a Task Manager Using OOP](6.3-Project-Build-a-Task-Manager-Using-OOP)
+- [6.12 Testing](6.12-Testing)
 
 
 ***
