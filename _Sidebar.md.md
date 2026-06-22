@@ -145,7 +145,8 @@
 - [6.1 Introduction to Object-Oriented Programming in Python](6.1-Introduction-to-Object-Oriented-Programming-in-Python)
 - [6.2 Python Magic Methods: `__str__` and `__repr__`](6.2-Python-Magic-Methods-`__str__`-and-`__repr__`)
 - [6.3 Coding Exercise: Classes and Objects](6.3-Coding-Exercise-Classes-and-Objects)
-- [6.4 Project: Build a Task Manager Using OOP](6.4-Project-Build-a-Task-Manager-Using-OOP)
+- [6.4 Understanding the Solution](6.4-Understanding-the-Solution)
+- [6.5 Project: Build a Task Manager Using OOP](6.5-Project-Build-a-Task-Manager-Using-OOP)
 - [6.12 Testing](6.12-Testing)
 
 
