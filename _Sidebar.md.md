@@ -150,6 +150,7 @@
 - [6.6 Coding Exercise: `@classmethod` and `@staticmethod`](6.6-Coding-Exercise-`@classmethod`-and-`@staticmethod`)
 - [6.7 Understanding the Solution: Complete the Store Class](6.7-Understanding-the-Solution-Complete-the-Store-Class)
 - [6.8 Inheritance in Python](6.8-Inheritance-in-Python)
+- [6.9 Class Composition](6.9-Class-Composition)
 - [6.6 Project: Build a Task Manager Using OOP](6.5-Project-Build-a-Task-Manager-Using-OOP)
 - [6.12 Testing](6.12-Testing)
 
