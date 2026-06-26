@@ -153,8 +153,8 @@
 - [6.9 Class Composition](6.9-Class-Composition)
 - [6.10 Type Hinting in Python](6.10-Type-Hinting-in-Python)
 - [6.11 Imports in Python](6.11-Imports-in-Python)
-- [6.6 Project: Build a Task Manager Using OOP](6.5-Project-Build-a-Task-Manager-Using-OOP)
-- [6.12 Testing](6.12-Testing)
+- [6.12 Relative Imports](6.12-Relative-Imports)
+- [6.18 Testing](6.12-Testing)
 
 
 ***
