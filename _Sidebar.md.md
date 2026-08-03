@@ -156,6 +156,7 @@
 - [6.12 Relative Imports](6.12-Relative-Imports)
 - [6.13 Handling Errors and Exceptions in Python](6.13-Handling-Errors-and-Exceptions-in-Python)
 - [6.14 Creating Custom Exceptions](6.14-Creating-Custom-Exceptions)
+- [6.15 First-Class Functions in Python](6.15-First---Class-Functions-in-Python)
 - [6.18 Testing](6.12-Testing)
 
 
