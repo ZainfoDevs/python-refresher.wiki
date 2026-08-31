@@ -159,7 +159,8 @@
 - [6.15 First-Class Functions in Python](6.15-First---Class-Functions-in-Python)
 - [6.16 Decorators in Python](6.16-Decorators-in-Python)
 - [6.17 The `@` Syntax for Decorators](6.17-The-`@`-Syntax-for-Decorators)
-- [6.18 Testing](6.12-Testing)
+- [6.18 Decorating Functions That Accept Arguments](6.18-Decorating-Functions-That-Accept-Arguments)
+- [6.25 Testing](6.12-Testing)
 
 
 ***
