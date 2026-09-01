@@ -34,6 +34,7 @@
 - [2.1.8 Dictionary Types](2.1.8-Dictionary-Types)
 - [2.1.9 Tuples](2.1.9-Tuples)
 - [2.1.10 Python Data Types — Quick Reference](2.1.10-Python-Data-Types—-Quick-Reference)
+- [2.1.11 Mutability in Python](2.1.11-Mutability-in-Python)
 - [2.2 Operations with Data Types](2.2-Operations-with-Data-Types)
 - [2.2.1 Introduction](2.2.1-Introduction)
 - [2.2.2 Supplementary Information — Operations with Lists](2.2.2-Supplementary-Information-—-Operations-with-Lists)
