@@ -166,6 +166,12 @@
 
 ***
 
-## 7 Scientific Computing
-- 7.1 NumPy
-- 7.2 Numerical Computing
+## 7 Mutable and Immutable Objects in Python
+- [7.1 Imports in Python](6.11-Imports-in-Python)
+- [7.2 Relative Imports](6.12-Relative-Imports)
+
+***
+
+## 8 Scientific Computing
+- 8.1 NumPy
+- 8.2 Numerical Computing
