@@ -160,6 +160,7 @@
 - [6.16 Decorators in Python](6.16-Decorators-in-Python)
 - [6.17 The `@` Syntax for Decorators](6.17-The-`@`-Syntax-for-Decorators)
 - [6.18 Decorating Functions That Accept Arguments](6.18-Decorating-Functions-That-Accept-Arguments)
+- [6.19 Creating Decorators That Accept Arguments](6.19-Creating-Decorators-That-Accept-Arguments)
 - [6.25 Testing](6.12-Testing)
 
 
