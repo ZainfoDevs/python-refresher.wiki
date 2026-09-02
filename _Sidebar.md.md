@@ -48,7 +48,6 @@
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
 - [2.3.1 Creating Custom Functions in Python](2.3.1-Creating-Custom-Functions-in-Python)
 - [2.3.2 Using `return` in Functions](2.3.2-Using-`return`-in-Functions)
-- [2.3.2.1 Mutable Default Arguments in Python](2.3.2.1-Mutable-Default-Arguments-in-Python)
 - [2.3.3 Intro to Conditionals](2.3.3-Intro-to-Conditionals)
 - [2.3.4 If Conditional Example](2.3.1-If-Conditional-Example)
 - [2.3.5 How the Function Makes Decisions](2.3.5-How-the-Function-Makes-Decisions)
@@ -159,6 +158,7 @@
 - [6.13 Handling Errors and Exceptions in Python](6.13-Handling-Errors-and-Exceptions-in-Python)
 - [6.14 Creating Custom Exceptions](6.14-Creating-Custom-Exceptions)
 - [6.15 First-Class Functions in Python](6.15-First---Class-Functions-in-Python)
+- [6.15.1 Mutable Default Parameters in Python](6.15.1-Mutable-Default-Parameters-in-Python])
 - [6.16 Decorators in Python](6.16-Decorators-in-Python)
 - [6.17 The `@` Syntax for Decorators](6.17-The-`@`-Syntax-for-Decorators)
 - [6.18 Decorating Functions That Accept Arguments](6.18-Decorating-Functions-That-Accept-Arguments)
@@ -167,13 +167,3 @@
 
 
 ***
-
-## 7 Mutable and Immutable Objects in Python
-- [7.1 Imports in Python](6.11-Imports-in-Python)
-- [7.2 Relative Imports](6.12-Relative-Imports)
-
-***
-
-## 8 Scientific Computing
-- 8.1 NumPy
-- 8.2 Numerical Computing
