@@ -49,7 +49,7 @@
 - [2.3.1 Creating Custom Functions in Python](2.3.1-Creating-Custom-Functions-in-Python)
 - [2.3.2 Using `return` in Functions](2.3.2-Using-`return`-in-Functions)
 - [2.3.3 Intro to Conditionals](2.3.3-Intro-to-Conditionals)
-- [2.3.4 If Conditional Example](2.3.1-If-Conditional-Example)
+- [2.3.4 If Conditional Example](2.3.4-If-Conditional-Example)
 - [2.3.5 How the Function Makes Decisions](2.3.5-How-the-Function-Makes-Decisions)
 - [2.3.6 Using Conditionals Outside Functions](2.3.6-Using-Conditionals-Outside-Functions)
 - [2.3.7 Combining Conditions with `and` and `or`](2.3.7-Combining-Conditions-with-`and`-and-`or`)
