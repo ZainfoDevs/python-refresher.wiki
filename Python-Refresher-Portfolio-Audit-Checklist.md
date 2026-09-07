@@ -6,9 +6,9 @@
 
 * [x] [1.1 What is Python](1.1-What-is-Python)
 * [x] [1.2 How Python Executes Code](1.2-How-Python-Executes-Code)
-* [ ] [1.3 Integrated Development Environments](1.3-Integrated-Development-Environments)
-* [ ] [1.4 Installing Python](1.4-Installing-Python)
-* [ ] [1.4.1 Installing Python on macOS](1.4.1-Installing-Python-on-macOS)
+* [x] [1.3 Integrated Development Environments](1.3-Integrated-Development-Environments)
+* [x] [1.4 Installing Python](1.4-Installing-Python)
+* [x] [1.4.1 Installing Python on macOS](1.4.1-Installing-Python-on-macOS)
 * [ ] [1.4.2 Verifying Python Installaton on macOS](1.4.2-Verifying-Python-Installation-on-macOS)
 * [ ] [1.4.3 Installing Python on Windows](1.4.3-Installing-Python-on-Windows)
 * [ ] [1.4.4 Verifying Python Installaton on Windows](1.4.4-Verifying-Python-Installation-on-Windows)
