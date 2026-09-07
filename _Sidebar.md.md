@@ -158,7 +158,7 @@
 - [6.13 Handling Errors and Exceptions in Python](6.13-Handling-Errors-and-Exceptions-in-Python)
 - [6.14 Creating Custom Exceptions](6.14-Creating-Custom-Exceptions)
 - [6.15 First-Class Functions in Python](6.15-First---Class-Functions-in-Python)
-- [6.15.1 Mutable Default Parameters in Python](6.15.1-Mutable-Default-Parameters-in-Python])
+- [6.15.1 Mutable Default Parameters in Python](6.15.1-Mutable-Default-Parameters-in-Python)
 - [6.16 Decorators in Python](6.16-Decorators-in-Python)
 - [6.17 The `@` Syntax for Decorators](6.17-The-`@`-Syntax-for-Decorators)
 - [6.18 Decorating Functions That Accept Arguments](6.18-Decorating-Functions-That-Accept-Arguments)
