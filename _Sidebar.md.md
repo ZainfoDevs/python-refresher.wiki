@@ -8,7 +8,7 @@
 - [1.4.1 Installing Python on macOS](1.4.1-Installing-Python-on-macOS)
 - [1.4.2 Verifying Python Installaton on macOS](1.4.2-Verifying-Python-Installation-on-macOS)
 - [1.4.3 Installing Python on Windows](1.4.3-Installing-Python-on-Windows)
-- [1.4.4 Verifying Python Installaton on Windows](1.4.2-Verifying-Python-Installation-on-Windows)
+- [1.4.4 Verifying Python Installaton on Windows](1.4.4-Verifying-Python-Installation-on-Windows)
 - [1.5 Setting up Visual Studio Code](1.5-Setting-up-Visual-Studio-Code)
 - [1.5.1 Setting up Visual Studio Code on macOS](1.5.1-Setting-up-Visual-Studio-Code-on-macOS)
 - [1.5.2 Setting up Visual Studio Code on Windows](1.5.2-Setting-up-Visual-Studio-Code-on-Windows)
