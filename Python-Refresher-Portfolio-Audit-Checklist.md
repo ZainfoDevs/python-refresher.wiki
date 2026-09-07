@@ -5,7 +5,7 @@
 ## 1 Introduction
 
 * [x] [1.1 What is Python](1.1-What-is-Python)
-* [ ] [1.2 How Python Executes Code](1.2-How-Python-Executes-Code)
+* [x] [1.2 How Python Executes Code](1.2-How-Python-Executes-Code)
 * [ ] [1.3 Integrated Development Environments](1.3-Integrated-Development-Environments)
 * [ ] [1.4 Installing Python](1.4-Installing-Python)
 * [ ] [1.4.1 Installing Python on macOS](1.4.1-Installing-Python-on-macOS)
