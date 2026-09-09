@@ -164,6 +164,8 @@
 - [6.18 Decorating Functions That Accept Arguments](6.18-Decorating-Functions-That-Accept-Arguments)
 - [6.19 Creating Decorators That Accept Arguments](6.19-Creating-Decorators-That-Accept-Arguments)
 - [6.20 Testing](6.20-Testing)
+- [6.21 Testing](6.21-Testing)
+- [6.22 Testing](6.22-Testing)
 
 
 
