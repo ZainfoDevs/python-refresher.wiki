@@ -1,18 +1,19 @@
 # Python Refresher
 
 ## 1 Introduction
-- [1.1 What is Python](1.1-What-is-Python)
+
+- [1.1 What Is Python?](1.1-What-is-Python)
 - [1.2 How Python Executes Code](1.2-How-Python-Executes-Code)
 - [1.3 Integrated Development Environments](1.3-Integrated-Development-Environments)
 - [1.4 Installing Python](1.4-Installing-Python)
-    - [1.4.1 Installing Python on macOS](1.4.1-Installing-Python-on-macOS)
-    - [1.4.2 Verifying the Python Installation on macOS](1.4.2-Verifying-Python-Installation-on-macOS)
-    - [1.4.3 Installing Python on Windows](1.4.3-Installing-Python-on-Windows)
-    - [1.4.4 Verifying the Python Installation on Windows](1.4.4-Verifying-Python-Installation-on-Windows)
-- [1.5 Setting up Visual Studio Code](1.5-Setting-up-Visual-Studio-Code)
-- [1.5.1 Setting up Visual Studio Code on macOS](1.5.1-Setting-up-Visual-Studio-Code-on-macOS)
-- [1.5.2 Setting up Visual Studio Code on Windows](1.5.2-Setting-up-Visual-Studio-Code-on-Windows)
-- [1.5.3 Installing the Python Extension and Enable the Run Python File Button](1.5.3-Installing-the-Python-Extension-and-Enable-the-Run-Python-File-Button)
+  - [1.4.1 Installing Python on macOS](1.4.1-Installing-Python-on-macOS)
+  - [1.4.2 Verifying the Python Installation on macOS](1.4.2-Verifying-Python-Installation-on-macOS)
+  - [1.4.3 Installing Python on Windows](1.4.3-Installing-Python-on-Windows)
+  - [1.4.4 Verifying the Python Installation on Windows](1.4.4-Verifying-Python-Installation-on-Windows)
+- [1.5 Setting Up Visual Studio Code for Python Development](1.5-Setting-Up-Visual-Studio-Code-for-Python-Development)
+  - [1.5.1 Installing Visual Studio Code on macOS](1.5.1-Installing-Visual-Studio-Code-on-macOS)
+  - [1.5.2 Installing Visual Studio Code on Windows](1.5.2-Installing-Visual-Studio-Code-on-Windows)
+  - [1.5.3 Installing the Python Extension](1.5.3-Installing-the-Python-Extension)
 - [1.6 Writing and Running a Python Program](1.6-Writing-and-Running-a-Python-Program)
 - [1.7 Python Arithmetic Operators](1.7-Python-Arithmetic-Operators)
 
