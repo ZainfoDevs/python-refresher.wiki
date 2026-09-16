@@ -15,7 +15,7 @@
 * [x] [1.5 Setting up Visual Studio Code](1.5-Setting-up-Visual-Studio-Code)
 * [x] [1.5.1 Setting up Visual Studio Code on macOS](1.5.1-Setting-up-Visual-Studio-Code-on-macOS)
 * [x] [1.5.2 Setting up Visual Studio Code on Windows](1.5.2-Setting-up-Visual-Studio-Code-on-Windows)
-* [ ] [1.5.3 Installing the Python Extension and Enable the Run Python File Button](1.5.3-Installing-the-Python-Extension-and-Enable-the-Run-Python-File-Button)
+* [x] [1.5.3 Installing the Python Extension]([1.5.3-Installing-the-Python-Extension)
 * [ ] [1.6 Writing and Running a Python Program](1.6-Writing-and-Running-a-Python-Program)
 * [ ] [1.7 Python Arithmetic Operators](1.7-Python-Arithmetic-Operators)
 
