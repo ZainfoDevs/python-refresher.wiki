@@ -31,7 +31,7 @@
 - [2.1 Data Types](2.1-Data-Types)
   - [2.1.1 Variables - Why and How to Use Variables](2.1.1Variables--Why-and-How-to-Use-Variables)
   - [2.1.2 Python Interactive Shell](2.1.2-Python-Interactive-Shell)
-  - [2.1.3 Terminal](2.1.3-Terminal)
+  - [2.1.3 Using a Split Terminal in VS Code](2.1.3-Using-a-Split-Terminal-in-VS-Code)
   - [2.1.4 Simple Types: Integers, Strings, and Floats](2.1.4-Simple-Types-Integers,-Strings,-and-Floats)
   - [2.1.4.1 Type Conversion (Casting) in Python](2.1.4.1-Type-Conversion-(Casting)-in-Python)
   - [2.1.5 List Types](2.1.5-List-Types)
