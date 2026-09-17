@@ -1,4 +1,4 @@
-# Project Overview: Solar Monitoring System
+
 
 Throughout this refresher, you will use Python to explore parts of a solar monitoring system.
 
