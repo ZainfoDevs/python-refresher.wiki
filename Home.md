@@ -17,6 +17,7 @@ The course follows a progressive structure. Each section builds on the knowledge
 
 | Section | Focus |
 | --- | --- |
+| Tutorial Project| Project Overview: Solar Monitoring System
 | 1. Introduction | Install Python, set up your development environment, and run your first program. |
 | 2. Python Fundamentals | Work with data types, functions, conditionals, user input, and loops. |
 | 3. Intermediate Python | Use list comprehensions, function arguments, and file-processing techniques. |
