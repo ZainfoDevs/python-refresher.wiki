@@ -1,5 +1,12 @@
 # Python Refresher
 
+## Tutorial Project
+
+- [Project Overview: Solar Monitoring System](Project-Overview-Solar-Monitoring-System)
+
+
+***
+
 ## 1 Introduction
 
 - [1.1 What Is Python?](1.1-What-is-Python)
