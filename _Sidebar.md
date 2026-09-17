@@ -2,7 +2,7 @@
 
 ## Tutorial Project
 
-- [Project Overview: Solar Monitoring System](Project-Overview-Solar-Monitoring-System)
+- [Project Overview: Solar Monitoring System](Project-Overview-:-Solar-Monitoring-System)
 
 
 ***
