@@ -1,4 +1,9 @@
+<p align="center">
+<img src="https://raw.githubusercontent.com/ZainfoDevs/python-refresher/main/solar_monitoring_project.png" width="90%" alt="Telecoms Mobile Station with Solar Power System">
+</p>
 
+
+***
 
 Throughout this refresher, you will use Python to explore parts of a solar monitoring system.
 
@@ -8,11 +13,12 @@ The project is inspired by a practical question that arose during solar installa
 
 Installing the equipment solves one part of the problem. Teams still need reliable information about how each site performs after the installation.
 
-A monitoring system could help them track power output, identify equipment that has stopped reporting, investigate unexpected performance changes, and maintain records for operational reporting and billing support.
+A monitoring system could help them track power output, identify equipment that has stopped reporting, investigate unexpected performance changes, and maintain records to support operational reporting and billing.
 
 This tutorial uses that need as the foundation for its Python examples.
 
----
+
+***
 
 ## Why This Project Matters
 
@@ -30,7 +36,8 @@ A software application can organize this information and make it easier to use.
 
 As you progress through the refresher, you will learn how Python can represent, process, and organize the data behind such a system.
 
----
+
+***
 
 ## Information the System Needs
 
@@ -48,9 +55,10 @@ A solar monitoring system needs several kinds of information.
 | Panel outputs | Connects each panel to its recorded output |
 | Site coordinates | Identifies the site's geographic location |
 
-This information will give the examples in the course a consistent purpose.
+This information gives the course examples a consistent purpose.
 
----
+
+***
 
 ## Preview the Project Data
 
@@ -81,7 +89,8 @@ You will build and explore this data step by step as you progress through the co
 
 For now, notice that the code represents different pieces of information about the site and its solar equipment.
 
----
+
+***
 
 ## How the Project Develops
 
@@ -99,9 +108,10 @@ You will learn how to:
 - validate information and handle errors
 - control access to protected operations with decorators
 
-The project will grow alongside your Python knowledge. Each guide will focus on one concept while contributing to the larger system.
+The project will grow as your Python knowledge grows. Each guide will focus on one concept while contributing to the larger system.
 
----
+
+***
 
 ## Project Scope
 
@@ -111,7 +121,8 @@ It does not connect to live solar equipment or use client information. The site 
 
 The project focuses on the Python concepts and information structures that could support a monitoring application. It does not represent a production monitoring or billing platform.
 
----
+
+***
 
 ## What This Project Demonstrates
 
@@ -125,7 +136,8 @@ You will not only learn what Python syntax looks like. You will also learn how t
 - develop a solution in manageable stages
 - explain how each part supports the wider system
 
----
+
+***
 
 ## Next Step
 
