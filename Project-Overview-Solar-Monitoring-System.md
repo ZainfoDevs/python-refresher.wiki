@@ -141,9 +141,11 @@ You will not only learn what Python syntax looks like. You will also learn how t
 
 ## Next Step
 
-Continue to [What is Python](https://github.com/ZainfoDevs/python-refresher/wiki/1.1-What-is-Python).
+Continue to [What is Python](1.1-What-is-Python).
 
----
+
+***
+
 
 <p align="center"><strong>Keep building. Keep learning.<br>ZainfoDevs 🚀</strong></p>
 
