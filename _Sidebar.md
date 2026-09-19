@@ -14,7 +14,7 @@
 - [1.3 Integrated Development Environments](1.3-Integrated-Development-Environments)
 - [1.4 Installing Python](1.4-Installing-Python)
   - [1.4.1 Installing Python on macOS](1.4.1-Installing-Python-on-macOS)
-  - [1.4.2 Verifying the Python Installation on macOS](1.4.2-Verifying-Python-Installation-on-macOS)
+  -[Verifying Python Installation on macOS](1.4.2-Verifying-Python-Installation-on-macOS)
   - [1.4.3 Installing Python on Windows](1.4.3-Installing-Python-on-Windows)
   - [1.4.4 Verifying the Python Installation on Windows](1.4.4-Verifying-Python-Installation-on-Windows)
 - [1.5 Setting Up Visual Studio Code for Python Development](1.5-Setting-Up-Visual-Studio-Code-for-Python-Development)
