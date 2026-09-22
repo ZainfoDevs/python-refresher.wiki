@@ -32,6 +32,9 @@ Use the table of contents below or the Wiki sidebar to navigate the course.
 
 ## Table of Contents
 
+## 0 Tutorial Project
+
+
 ### 1 Introduction
 
 - [1.1 What Is Python?](1.1-What-is-Python)
