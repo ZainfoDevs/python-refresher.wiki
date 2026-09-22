@@ -231,18 +231,6 @@ Use the table of contents below or the Wiki sidebar to navigate the course.
 
 ***
 
-## 7 Style Guide
-- [7.1 Python Refresher Style Guide](7.1-Python-Refresher-Style-Guide)
-
-
-***
-
-## 8 Python Refresher Portfolio Audit Review
-- [8.1 Python Refresher Portfolio Audit Checklist](8.1-Python-Refresher-Portfolio-Audit-Checklist)
-
-
-***
-
 ## What You Will Learn
 
 By working through this course, you will learn how to:
@@ -313,6 +301,18 @@ I am an information developer and technical writer with almost 20 years of exper
 Since 2021, I have combined Python development with software documentation and educational content. I create structured, beginner-friendly resources that make complex technical concepts easier to understand and apply.
 
 My goal is simple: to make learning Python practical, understandable, and accessible.
+
+
+***
+
+***
+
+## About the Refresher
+
+This refresher follows a documented style guide that defines its topic types, page structure, voice, formatting, and screenshot standards.
+
+- [ZainfoDevs Python Refresher Style Guide](ZainfoDevs-Python-Refresher-Style-Guide)
+- [Python Refresher Portfolio Audit Checklist](Python-Refresher-Portfolio-Audit-Checklist)
 
 
 ***
