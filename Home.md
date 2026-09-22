@@ -27,14 +27,16 @@ The course follows a progressive structure. Each section builds on the knowledge
 
 Use the table of contents below or the Wiki sidebar to navigate the course.
 
+***
+
+## Start Here
+
+Before you begin section 1, read the [Project Overview: Solar Monitoring System](Project-Overview-Solar-Monitoring-System). 
+It introduces the monitoring system you will build throughout the refresher and explains why each concept matters.
 
 ***
 
 ## Table of Contents
-
-### Project Overview
-
-[Project Overview: Solar Monitoring System](Project-Overview-Solar-Monitoring-System)
 
 ### 1 Introduction
 
