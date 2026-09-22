@@ -171,9 +171,14 @@
 - [6.17 The `@` Syntax for Decorators](6.17-The-`@`-Syntax-for-Decorators)
 - [6.18 Decorating Functions That Accept Arguments](6.18-Decorating-Functions-That-Accept-Arguments)
 - [6.19 Creating Decorators That Accept Arguments](6.19-Creating-Decorators-That-Accept-Arguments)
-- [6.20 Testing](6.20-Testing)
-- [6.21 Testing](6.21-Testing)
-- [6.22 Testing](6.22-Testing)
+
+
+***
+
+## 7 Style Guide
+
+- [7.1 Python Refresher Style Guide](7.1-Python-Refresher-Style-Guide)
+
 
 
 
