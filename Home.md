@@ -63,7 +63,7 @@ Use the table of contents below or the Wiki sidebar to navigate the course.
 - [2.1.4 Simple Types: Integers, Strings, and Floats](2.1.4-Simple-Types-Integers,-Strings,-and-Floats)
 - [2.1.4.1 Type Conversion (Casting) in Python](2.1.4.1-Type-Conversion-(Casting)-in-Python)
 - [2.1.5 List Types](2.1.5-List-Types)
-- [2.1.5.1 List Types Infographic](2.1.5.1-List-Types-Inforgraphic)
+- [2.1.5.1 List Types Infographic](2.1.5.1-List-Types-Infographic)
 - [2.1.6 Ranges](2.1.6-Ranges)
 - [2.1.7 Data Type Attributes](2.1.7-Data-Type-Attributes)
 - [2.1.7.1 How to Find Out What Code You Need](2.1.7.1-How-to-Find-Out-What-Code-You-Need)
