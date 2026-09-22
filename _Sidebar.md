@@ -175,8 +175,8 @@
 
 ***
 
-## 7 Style Guide
-- [7.1 Python Refresher Style Guide](7.1-Python-Refresher-Style-Guide)
+## About the Refresher
+- [ZainfoDevs Python Refresher Style Guide](ZainfoDevs-Python-Refresher-Style-Guide)
 
 
 ***
