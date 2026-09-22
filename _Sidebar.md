@@ -181,8 +181,8 @@
 
 ***
 
-## 8 Python Refresher Portfolio Audit Review
-- [8.1 Python Refresher Portfolio Audit Checklist](8.1-Python-Refresher-Portfolio-Audit-Checklist)
+## Python Refresher Portfolio Audit Review
+- [Python Refresher Portfolio Audit Checklist](Python-Refresher-Portfolio-Audit-Checklist)
 
 
 
