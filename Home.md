@@ -231,6 +231,18 @@ Use the table of contents below or the Wiki sidebar to navigate the course.
 
 ***
 
+## 7 Style Guide
+- [7.1 Python Refresher Style Guide](7.1-Python-Refresher-Style-Guide)
+
+
+***
+
+## 8 Python Refresher Portfolio Audit Review
+- [8.1 Python Refresher Portfolio Audit Checklist](8.1-Python-Refresher-Portfolio-Audit-Checklist)
+
+
+***
+
 ## What You Will Learn
 
 By working through this course, you will learn how to:
