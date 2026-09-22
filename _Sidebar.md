@@ -1,6 +1,6 @@
 # Python Refresher
 
-## 0 Tutorial Project
+## Tutorial Project
 
 - [Project Overview: Solar Monitoring System](Project-Overview-Solar-Monitoring-System)
 
