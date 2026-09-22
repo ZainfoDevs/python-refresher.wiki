@@ -32,7 +32,7 @@ Use the table of contents below or the Wiki sidebar to navigate the course.
 
 ## Table of Contents
 
-### 0 Tutorial Project
+### Project Overview
 
 [Project Overview: Solar Monitoring System](Project-Overview-Solar-Monitoring-System)
 
