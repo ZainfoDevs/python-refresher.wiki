@@ -176,8 +176,13 @@
 ***
 
 ## 7 Style Guide
-
 - [7.1 Python Refresher Style Guide](7.1-Python-Refresher-Style-Guide)
+
+
+***
+
+## 8 Python Refresher Portfolio Audit
+- [8.1 Portfolio Audit Review](8.1-Portfolio-Audit-Review)
 
 
 
