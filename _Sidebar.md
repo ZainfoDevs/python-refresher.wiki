@@ -52,7 +52,7 @@
   - [2.2.6 Accessing Characters & Slices in Strings](2.2.6-Accessing-Characters-&-Slices-in-Strings)
   - [2.2.7 Accessing Dictionary Values](2.2.7-Accessing-Dictionary-Values)
   - [2.2.8 Converting Between Collection Types](2.2.8-Converting-Between-Collection-Types)
-  - [2.2.9 Cheat Sheet – Operations with Data Types](2.2.9-Cheat-Sheet-–-Operations-with-Data-Types)
+  - [2.2.9 Operations with Data Types — Quick Reference](2.2.9-Operations-with-Data-Types-—-Quick-Reference)
 - [2.3 Functions and Conditionals](2.3-Functions-and-Conditionals)
   - [2.3.1 Creating Custom Functions in Python](2.3.1-Creating-Custom-Functions-in-Python)
   - [2.3.2 Using `return` in Functions](2.3.2-Using-`return`-in-Functions)
