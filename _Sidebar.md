@@ -41,7 +41,7 @@
   - [2.1.7.1 How to Find Out What Code You Need](2.1.7.1-How-to-Find-Out-What-Code-You-Need)
   - [2.1.8 Dictionary Types](2.1.8-Dictionary-Types)
   - [2.1.9 Tuples](2.1.9-Tuples)
-  - [2.1.10 Python Data Types — Quick Reference](2.1.10-Python-Data-Types—-Quick-Reference)
+- [2.1.10 Python Data Types — Quick Reference](2.1.10-Python-Data-Types—-Quick-Reference)
   - [2.1.11 Mutability in Python](2.1.11-Mutability-in-Python)
 - [2.2 Operations with Data Types](2.2-Operations-with-Data-Types)
   - [2.2.1 Introduction](2.2.1-Introduction)
