@@ -44,7 +44,7 @@
   - [2.1.10 Python Data Types Quick Reference](2.1.10-Python-Data-Types-Quick-Reference)
   - [2.1.11 Mutability in Python](2.1.11-Mutability-in-Python)
 - [2.2 Operations with Data Types](2.2-Operations-with-Data-Types)
-  - [2.2.1 Using Arithmetic Operators](2.2.1-Using-Arithmetic-Operators)
+  - [2.2.1 Applying Arithmetic Operators](2.2.1-Applying-Arithmetic-Operators)
   - [2.2.2 Working with List Methods](2.2.2-Working-with-List-Methods)
   - [2.2.3 Accessing List Items](2.2.3-Accessing-List-Items)
   - [2.2.4 Accessing List Slices](2.2.4-Accessing-List-Slices)
