@@ -46,7 +46,7 @@
 - [2.2 Operations with Data Types](2.2-Operations-with-Data-Types)
   - [2.2.1 Using Arithmetic Operators](2.2.1-Using-Arithmetic-Operators)
   - [2.2.2 Working with List Methods](2.2.2-Working-with-List-Methods)
-  - [2.2.3 Accessing Lists Items](2.2.3-Accessing-Lists-Items)
+  - [2.2.3 Accessing List Items](2.2.3-Accessing-List-Items)
   - [2.2.4 Accessing List Slices](2.2.4-Accessing-List-Slices)
   - [2.2.5 Accessing Items and Slicing with Negative Indexes](2.2.5-Accessing-Items-and-Slicing-with-Negative-Indexes)
   - [2.2.6 Accessing Characters & Slices in Strings](2.2.6-Accessing-Characters-&-Slices-in-Strings)
